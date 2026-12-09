@@ -10,5 +10,6 @@
   },
   "devDependencies": {
     "vite": "^8.4.0"
-  }
+  },
+  "description": "Juego Adivina el número hecho con Vite y Vanilla JS"
 }

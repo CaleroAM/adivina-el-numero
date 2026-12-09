@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #1d2433;
+}
+
+.juego {
+  width: 100%;
+  max-width: 440px;
+  margin: 16px;
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.dificultad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+select {
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.entrada {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+#numero {
+  width: 140px;
+  padding: 10px;
+  font-size: 18px;
+  border: 2px solid #c8d1e6;
+  border-radius: 8px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+button.secundario {
+  margin-top: 16px;
+  background: #2a5298;
+}
+
+#mensaje {
+  min-height: 24px;
+  margin-top: 16px;
+  font-weight: bold;
+}
+
+#mensaje.ganaste { color: #2e7d32; }
+#mensaje.perdiste { color: #c62828; }
+#mensaje.aviso { color: #e65100; }
+
+#intentos,
+#record {
+  color: #5b6478;
+  font-size: 14px;
+}
+
+#historial {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  min-height: 30px;
+}
+
+.chip {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  background: #e3e8f4;
+}
+
+.chip.alto { background: #ffe0b2; }
+.chip.bajo { background: #bbdefb; }
+.chip.ganaste { background: #c8e6c9; }
