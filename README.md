@@ -10,8 +10,8 @@ Extras que agregué:
 - La lógica está separada en `juego.js` (ES Modules)
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 Demo: https://caleroam.github.io/adivina-el-numero/
