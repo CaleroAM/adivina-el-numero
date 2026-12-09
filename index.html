@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adivina el número</title>
+  <script type="module" crossorigin src="./assets/index-DNPmzL_h.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-5N9XlH9Y.css">
+</head>
+<body>
+  <main class="juego">
+    <h1>🎯 Adivina el número</h1>
+
+    <div class="dificultad">
+      <label for="nivel">Dificultad:</label>
+      <select id="nivel">
+        <option value="fácil">Fácil (1-50, 10 intentos)</option>
+        <option value="normal" selected>Normal (1-100, 7 intentos)</option>
+        <option value="difícil">Difícil (1-200, 6 intentos)</option>
+      </select>
+    </div>
+
+    <p id="instrucciones">La computadora ha generado un número entre 1 y 100. ¡Adivínalo!</p>
+
+    <div class="entrada">
+      <input type="number" id="numero" placeholder="Tu número">
+      <button id="adivinar">Adivinar</button>
+    </div>
+
+    <p id="mensaje"></p>
+    <p id="intentos"></p>
+
+    <div id="historial"></div>
+
+    <button id="reiniciar" class="secundario">Nuevo juego</button>
+    <p id="record"></p>
+  </main>
+</body>
+</html>
